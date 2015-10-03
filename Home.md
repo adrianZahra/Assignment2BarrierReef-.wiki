@@ -20,7 +20,7 @@ NOTE - The group will communicate through Google Hangouts.
 Mission Statement - Alex  
 Success Evaluation - Alex  
 Target Audience - Jonathan  
-Content - **ADD LIST OF OF PAGES AND CONTENT TO GO ON EACH PAGE**  
+Content - James   
 Site Flowchart - Jonathan  
 GitHub Repository Link - Adrian  
 
