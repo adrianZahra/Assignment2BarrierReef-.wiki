@@ -22,7 +22,9 @@ Success Evaluation - Alex
 Target Audience - Jonathan  
 Content - Group  
 Site Flowchart - Jonathan  
-Git Hub Repository Link - Adrian  
+GitHub Repository Link - Adrian  
+
+GitHub Wiki - Alex
 
 ## Design Comps & Developed Pages
 Comps - James  
