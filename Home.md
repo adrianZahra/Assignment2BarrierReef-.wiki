@@ -35,7 +35,7 @@ Final Commit to GitHub with commit of "m1" - ADD
 
 Submission to http://ditwebtvs.jcu.edu.au/~bro10/m1 - ADD
 
-Upload zip file containing all updated files to LearnJCU - Everyone
+Upload zip file containing all updated files to LearnJCU - Everyone individually
 
 # Initial Agreement for Milestone 2 - Finished Product
 Home Page  
@@ -54,4 +54,4 @@ Final Commit to GitHub with commit of "m2" - ADD
 
 Submission to http://ditwebtvs.jcu.edu.au/~bro10/m2 - ADD
 
-Upload zip file containing all updated files to LearnJCU - Everyone
+Upload zip file containing all updated files to LearnJCU - Everyone individually
