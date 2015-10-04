@@ -2,16 +2,20 @@
 
 ## Contact Details
 Name: Jonathan Daley  
-Email: jonathan.daley@my.jcu.edu.au
+Email: jonathan.daley@my.jcu.edu.au  
+Username: JonathanHenryDaley
 
 Name: James Mogg  
-Email: james.mogg@my.jcu.edu.au
+Email: james.mogg@my.jcu.edu.au  
+Username: gamer6778
 
 Name: Alexandra Cameron  
-Email: alexandra.cameron@my.jcu.edu.au
+Email: alexandra.cameron@my.jcu.edu.au  
+Username: alexandracameron
 
 Name: Adrian Zahra  
-Email: adrian.zahra@my.jcu.edu.au
+Email: adrian.zahra@my.jcu.edu.au  
+Username: adrianZahra
 
 NOTE - The group will communicate through Google Hangouts.
 
