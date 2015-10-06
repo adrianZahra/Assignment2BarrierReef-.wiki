@@ -54,7 +54,7 @@ index.html - ADD
 about.html - ADD  
 style.css - ADD  
 
-Final Commit to GitHub with commit of "m1" - ADD
+Final Commit to GitHub with tag of "m1" - ADD
 
 Submission to http://ditwebtvs.jcu.edu.au/~bro10/m1 - ADD
 
@@ -73,7 +73,7 @@ Submission -
 
 Peer Assessment - Everyone
 
-Final Commit to GitHub with commit of "m2" - ADD
+Final Commit to GitHub with tag of "m2" - ADD
 
 Submission to http://ditwebtvs.jcu.edu.au/~bro10/m2 - ADD
 
